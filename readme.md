@@ -14,7 +14,7 @@
 
 # 🌟 About Me
 
-🚀 DevOps Engineer with **3–5 years** of experience designing, automating, and managing cloud-native infrastructure.
+🚀 DevOps Engineer with **5 years** of experience designing, automating, and managing cloud-native infrastructure.
 
 💡 Passionate about:
 
@@ -33,10 +33,10 @@
 # 🚀 Tech Stack
 
 ## ☁ Cloud
-## onprem
+##   On premise
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp"/>
+<img src="https://skillicons.dev/icons?i=aws"/>
 </p>
 
 ---
@@ -67,7 +67,7 @@
 ## 🔄 CI/CD
 
 <p>
-<img src="https://skillicons.dev/icons?i=jenkins,githubactions,gitlab"/>
+<img src="https://skillicons.dev/icons?i=jenkins,githubactions"/>
 </p>
 
 ---
